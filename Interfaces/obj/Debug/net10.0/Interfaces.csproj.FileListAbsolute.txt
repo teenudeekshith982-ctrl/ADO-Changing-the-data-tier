@@ -1,0 +1,46 @@
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/Interfaces/bin/Debug/net10.0/Interfaces.deps.json
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/Interfaces/bin/Debug/net10.0/Interfaces.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/Interfaces/bin/Debug/net10.0/Interfaces.pdb
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/Interfaces/bin/Debug/net10.0/Models.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/Interfaces/bin/Debug/net10.0/Models.pdb
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/Interfaces/obj/Debug/net10.0/Interfaces.csproj.AssemblyReference.cache
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/Interfaces/obj/Debug/net10.0/Interfaces.GeneratedMSBuildEditorConfig.editorconfig
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/Interfaces/obj/Debug/net10.0/Interfaces.AssemblyInfoInputs.cache
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/Interfaces/obj/Debug/net10.0/Interfaces.AssemblyInfo.cs
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/Interfaces/obj/Debug/net10.0/Interfaces.csproj.CoreCompileInputs.cache
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/Interfaces/obj/Debug/net10.0/Interfaces.csproj.Up2Date
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/Interfaces/obj/Debug/net10.0/Interfaces.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/Interfaces/obj/Debug/net10.0/refint/Interfaces.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/Interfaces/obj/Debug/net10.0/Interfaces.pdb
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/Interfaces/obj/Debug/net10.0/ref/Interfaces.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/Interfaces/bin/Debug/net10.0/Interfaces.deps.json
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/Interfaces/bin/Debug/net10.0/Interfaces.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/Interfaces/bin/Debug/net10.0/Interfaces.pdb
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/Interfaces/bin/Debug/net10.0/Models.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/Interfaces/bin/Debug/net10.0/Models.pdb
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/Interfaces/obj/Debug/net10.0/Interfaces.csproj.AssemblyReference.cache
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/Interfaces/obj/Debug/net10.0/Interfaces.GeneratedMSBuildEditorConfig.editorconfig
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/Interfaces/obj/Debug/net10.0/Interfaces.AssemblyInfoInputs.cache
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/Interfaces/obj/Debug/net10.0/Interfaces.AssemblyInfo.cs
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/Interfaces/obj/Debug/net10.0/Interfaces.csproj.CoreCompileInputs.cache
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/Interfaces/obj/Debug/net10.0/Interfaces.csproj.Up2Date
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/Interfaces/obj/Debug/net10.0/Interfaces.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/Interfaces/obj/Debug/net10.0/refint/Interfaces.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/Interfaces/obj/Debug/net10.0/Interfaces.pdb
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/Interfaces/obj/Debug/net10.0/ref/Interfaces.dll
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\Interfaces\bin\Debug\net10.0\Interfaces.deps.json
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\Interfaces\bin\Debug\net10.0\Interfaces.dll
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\Interfaces\bin\Debug\net10.0\Interfaces.pdb
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\Interfaces\bin\Debug\net10.0\Models.dll
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\Interfaces\bin\Debug\net10.0\Models.pdb
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\Interfaces\obj\Debug\net10.0\Interfaces.csproj.AssemblyReference.cache
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\Interfaces\obj\Debug\net10.0\Interfaces.GeneratedMSBuildEditorConfig.editorconfig
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\Interfaces\obj\Debug\net10.0\Interfaces.AssemblyInfoInputs.cache
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\Interfaces\obj\Debug\net10.0\Interfaces.AssemblyInfo.cs
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\Interfaces\obj\Debug\net10.0\Interfaces.csproj.CoreCompileInputs.cache
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\Interfaces\obj\Debug\net10.0\Interfaces.sourcelink.json
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\Interfaces\obj\Debug\net10.0\Interfaces.csproj.Up2Date
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\Interfaces\obj\Debug\net10.0\Interfaces.dll
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\Interfaces\obj\Debug\net10.0\refint\Interfaces.dll
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\Interfaces\obj\Debug\net10.0\Interfaces.pdb
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\Interfaces\obj\Debug\net10.0\ref\Interfaces.dll

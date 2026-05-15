@@ -1,0 +1,82 @@
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/PresentationLayer/bin/Debug/net10.0/PresentationLayer
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/PresentationLayer/bin/Debug/net10.0/PresentationLayer.deps.json
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/PresentationLayer/bin/Debug/net10.0/PresentationLayer.runtimeconfig.json
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/PresentationLayer/bin/Debug/net10.0/PresentationLayer.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/PresentationLayer/bin/Debug/net10.0/PresentationLayer.pdb
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/PresentationLayer/bin/Debug/net10.0/BusinessLayer.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/PresentationLayer/bin/Debug/net10.0/DataAccessLayer.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/PresentationLayer/bin/Debug/net10.0/Interfaces.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/PresentationLayer/bin/Debug/net10.0/Models.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/PresentationLayer/bin/Debug/net10.0/NotificationSenders.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/PresentationLayer/bin/Debug/net10.0/BusinessLayer.pdb
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/PresentationLayer/bin/Debug/net10.0/DataAccessLayer.pdb
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/PresentationLayer/bin/Debug/net10.0/Interfaces.pdb
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/PresentationLayer/bin/Debug/net10.0/Models.pdb
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/PresentationLayer/bin/Debug/net10.0/NotificationSenders.pdb
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/PresentationLayer/obj/Debug/net10.0/PresentationLayer.csproj.AssemblyReference.cache
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/PresentationLayer/obj/Debug/net10.0/PresentationLayer.GeneratedMSBuildEditorConfig.editorconfig
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/PresentationLayer/obj/Debug/net10.0/PresentationLayer.AssemblyInfoInputs.cache
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/PresentationLayer/obj/Debug/net10.0/PresentationLayer.AssemblyInfo.cs
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/PresentationLayer/obj/Debug/net10.0/PresentationLayer.csproj.CoreCompileInputs.cache
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/PresentationLayer/obj/Debug/net10.0/Presenta.9C561136.Up2Date
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/PresentationLayer/obj/Debug/net10.0/PresentationLayer.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/PresentationLayer/obj/Debug/net10.0/refint/PresentationLayer.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/PresentationLayer/obj/Debug/net10.0/PresentationLayer.pdb
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/PresentationLayer/obj/Debug/net10.0/PresentationLayer.genruntimeconfig.cache
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/PresentationLayer/obj/Debug/net10.0/ref/PresentationLayer.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/PresentationLayer/bin/Debug/net10.0/PresentationLayer
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/PresentationLayer/bin/Debug/net10.0/PresentationLayer.deps.json
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/PresentationLayer/bin/Debug/net10.0/PresentationLayer.runtimeconfig.json
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/PresentationLayer/bin/Debug/net10.0/PresentationLayer.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/PresentationLayer/bin/Debug/net10.0/PresentationLayer.pdb
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/PresentationLayer/bin/Debug/net10.0/BusinessLayer.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/PresentationLayer/bin/Debug/net10.0/DataAccessLayer.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/PresentationLayer/bin/Debug/net10.0/Interfaces.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/PresentationLayer/bin/Debug/net10.0/Models.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/PresentationLayer/bin/Debug/net10.0/NotificationSenders.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/PresentationLayer/bin/Debug/net10.0/BusinessLayer.pdb
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/PresentationLayer/bin/Debug/net10.0/DataAccessLayer.pdb
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/PresentationLayer/bin/Debug/net10.0/Interfaces.pdb
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/PresentationLayer/bin/Debug/net10.0/Models.pdb
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/PresentationLayer/bin/Debug/net10.0/NotificationSenders.pdb
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/PresentationLayer/obj/Debug/net10.0/PresentationLayer.csproj.AssemblyReference.cache
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/PresentationLayer/obj/Debug/net10.0/PresentationLayer.GeneratedMSBuildEditorConfig.editorconfig
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/PresentationLayer/obj/Debug/net10.0/PresentationLayer.AssemblyInfoInputs.cache
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/PresentationLayer/obj/Debug/net10.0/PresentationLayer.AssemblyInfo.cs
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/PresentationLayer/obj/Debug/net10.0/PresentationLayer.csproj.CoreCompileInputs.cache
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/PresentationLayer/obj/Debug/net10.0/Presenta.9C561136.Up2Date
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/PresentationLayer/obj/Debug/net10.0/PresentationLayer.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/PresentationLayer/obj/Debug/net10.0/refint/PresentationLayer.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/PresentationLayer/obj/Debug/net10.0/PresentationLayer.pdb
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/PresentationLayer/obj/Debug/net10.0/PresentationLayer.genruntimeconfig.cache
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/PresentationLayer/obj/Debug/net10.0/ref/PresentationLayer.dll
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\PresentationLayer\bin\Debug\net10.0\PresentationLayer.exe
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\PresentationLayer\bin\Debug\net10.0\PresentationLayer.deps.json
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\PresentationLayer\bin\Debug\net10.0\PresentationLayer.runtimeconfig.json
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\PresentationLayer\bin\Debug\net10.0\PresentationLayer.dll
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\PresentationLayer\bin\Debug\net10.0\PresentationLayer.pdb
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\PresentationLayer\bin\Debug\net10.0\BusinessLayer.dll
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\PresentationLayer\bin\Debug\net10.0\DataAccessLayer.dll
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\PresentationLayer\bin\Debug\net10.0\Interfaces.dll
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\PresentationLayer\bin\Debug\net10.0\Models.dll
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\PresentationLayer\bin\Debug\net10.0\NotificationSenders.dll
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\PresentationLayer\bin\Debug\net10.0\BusinessLayer.pdb
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\PresentationLayer\bin\Debug\net10.0\DataAccessLayer.pdb
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\PresentationLayer\bin\Debug\net10.0\Interfaces.pdb
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\PresentationLayer\bin\Debug\net10.0\Models.pdb
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\PresentationLayer\bin\Debug\net10.0\NotificationSenders.pdb
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\PresentationLayer\obj\Debug\net10.0\PresentationLayer.csproj.AssemblyReference.cache
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\PresentationLayer\obj\Debug\net10.0\PresentationLayer.GeneratedMSBuildEditorConfig.editorconfig
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\PresentationLayer\obj\Debug\net10.0\PresentationLayer.AssemblyInfoInputs.cache
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\PresentationLayer\obj\Debug\net10.0\PresentationLayer.AssemblyInfo.cs
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\PresentationLayer\obj\Debug\net10.0\PresentationLayer.csproj.CoreCompileInputs.cache
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\PresentationLayer\obj\Debug\net10.0\PresentationLayer.sourcelink.json
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\PresentationLayer\obj\Debug\net10.0\Presenta.9C561136.Up2Date
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\PresentationLayer\obj\Debug\net10.0\PresentationLayer.dll
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\PresentationLayer\obj\Debug\net10.0\refint\PresentationLayer.dll
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\PresentationLayer\obj\Debug\net10.0\PresentationLayer.pdb
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\PresentationLayer\obj\Debug\net10.0\PresentationLayer.genruntimeconfig.cache
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\PresentationLayer\obj\Debug\net10.0\ref\PresentationLayer.dll
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\PresentationLayer\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\PresentationLayer\bin\Debug\net10.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\PresentationLayer\bin\Debug\net10.0\Npgsql.dll

@@ -1,0 +1,34 @@
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/Models/bin/Debug/net10.0/Models.deps.json
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/Models/bin/Debug/net10.0/Models.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/Models/bin/Debug/net10.0/Models.pdb
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/Models/obj/Debug/net10.0/Models.GeneratedMSBuildEditorConfig.editorconfig
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/Models/obj/Debug/net10.0/Models.AssemblyInfoInputs.cache
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/Models/obj/Debug/net10.0/Models.AssemblyInfo.cs
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/Models/obj/Debug/net10.0/Models.csproj.CoreCompileInputs.cache
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/Models/obj/Debug/net10.0/Models.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/Models/obj/Debug/net10.0/refint/Models.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/Models/obj/Debug/net10.0/Models.pdb
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem/Models/obj/Debug/net10.0/ref/Models.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/Models/bin/Debug/net10.0/Models.deps.json
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/Models/bin/Debug/net10.0/Models.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/Models/bin/Debug/net10.0/Models.pdb
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/Models/obj/Debug/net10.0/Models.GeneratedMSBuildEditorConfig.editorconfig
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/Models/obj/Debug/net10.0/Models.AssemblyInfoInputs.cache
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/Models/obj/Debug/net10.0/Models.AssemblyInfo.cs
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/Models/obj/Debug/net10.0/Models.csproj.CoreCompileInputs.cache
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/Models/obj/Debug/net10.0/Models.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/Models/obj/Debug/net10.0/refint/Models.dll
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/Models/obj/Debug/net10.0/Models.pdb
+/Users/teenudeekshith/Desktop/SimpleNotificationSystem_3tier/Models/obj/Debug/net10.0/ref/Models.dll
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\Models\bin\Debug\net10.0\Models.deps.json
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\Models\bin\Debug\net10.0\Models.dll
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\Models\bin\Debug\net10.0\Models.pdb
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\Models\obj\Debug\net10.0\Models.GeneratedMSBuildEditorConfig.editorconfig
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\Models\obj\Debug\net10.0\Models.AssemblyInfoInputs.cache
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\Models\obj\Debug\net10.0\Models.AssemblyInfo.cs
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\Models\obj\Debug\net10.0\Models.csproj.CoreCompileInputs.cache
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\Models\obj\Debug\net10.0\Models.sourcelink.json
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\Models\obj\Debug\net10.0\Models.dll
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\Models\obj\Debug\net10.0\refint\Models.dll
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\Models\obj\Debug\net10.0\Models.pdb
+E:\Presidio Training Assignments\SimpleNotificationSystem_3tierArchitecture\Models\obj\Debug\net10.0\ref\Models.dll
